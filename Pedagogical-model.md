@@ -14,3 +14,25 @@ At the local level we have **one file for every problem** that has the following
 * Tutor default: this is the core location of all default behavior
 * Student initiative: this is for responses to problem-specific student questions
 * Tutor opportunistic: this is for problem-specific misconceptions with specific remediation or constraint violations with specific remediation.
+
+#Model structure/notation
+Current idea is that each pedagogical model defines responses to "events" in as stateful a way as needed.
+Events could be:
+* Student submits an utterance (by typing or speaking)
+* Student presses backspace key (to revise an answer)
+* Timeout expires before student responds
+* Student presses button on interface (help button, answer submission)
+* Student types text into one of multiple fields on interface (e.g. multi step equation)
+
+The local model should define
+* The steps in the problem solution
+* The solution itself 
+* Ordering constraints on the steps
+    * No order
+    * Enforced order
+    * Order not enforced, but preferred (stoichiometry, or other cohesion-related)
+* The hint order
+* The hints attached to a step
+* Problem introduction/closing, etc
+* Step level question/answers
+* Problem level question/answers
