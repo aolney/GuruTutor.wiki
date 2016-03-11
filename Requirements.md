@@ -1,4 +1,4 @@
-# Requirements
+
 * 3D Agent
 * Text to speech with lipsync
 * Ordinary user install
@@ -11,6 +11,3 @@
 * Everything must be "jumpable" so elements can be isolated
 * Every GUI page must have a "report bug" that wraps up page and state object into bug report
 
-# Available tools
-* 3D Agent -- XNAgent
-* TTS -- MaryTTS
