@@ -36,3 +36,9 @@ The local model should define
 * Problem introduction/closing, etc
 * Step level question/answers
 * Problem level question/answers
+
+Sometimes we have problems where there are many possible solution paths. In such cases we prefer not to enumerate them all. Instead we define a single path (which can be seen as the tutor's example path in a Modeling style of instruction) and make sure that constraints are appropriate to detect errors created in other paths.
+
+For example, consider the problem
+
+$3/4 - x = 7/8$
