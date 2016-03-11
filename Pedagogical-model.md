@@ -41,4 +41,30 @@ Sometimes we have problems where there are many possible solution paths. In such
 
 For example, consider the problem
 
-$3/4 - x = 7/8$
+3/4 - x = 7/8
+
+There are two obvious solution paths
+
+###Combine terms first
+-x = 7/8 - 3/4
+
+-x = 7/8 - 6/8
+
+-x = 1/8
+
+###Convert fractions first
+8 ( 3/4 - x ) = 8 ( 7/8 )
+
+8 ( 3/4 ) - 8x = 8 ( 7/8 )
+
+6 - 8x = 7
+
+-8x = 1
+
+x = -1/8
+
+###Summary
+The point is that, as in the case of math, there are some problem domains that are essentially state spaces where there are multiple legal paths from the problem origin to the solution. It is impractical to enumerate them all. Instead it makes more sense to have (at least) one canned answer and a model of whether a step application violates a constraint. Going beyond this would require having a model that can dynamically generate paths between the current state and the solution (a runnable model). Here we are going to avoid that because
+
+* It is not clear it is absolutely necessary from a pedagogical perspective (cf learning from examples)
+* It would require a substantial investment of time/code resources
