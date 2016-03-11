@@ -6,9 +6,10 @@
 #Organization
 Can be global (applies to all problems) and local (applies to a given problem)
 
-At the global level we have **two** files
+At the global level we want to capture structure that would otherwise be duplicated across all problem files. We have at least **two** files, and **maybe three**
 * Student initiative: for generic, non problem specific initiative, like generic questions, metacognitive/metacommunicative responses
 * Tutor opportunistic: for generic, non problem specific opportunities, like encouragement or general misconceptions
+* Tutor default: may describe general structures that apply across all problems, such as a canonical hint sequence (may be empty/not exist)
 
 At the local level we have **one file for every problem** that has the following sections
 * Tutor default: this is the core location of all default behavior
