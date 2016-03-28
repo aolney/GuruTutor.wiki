@@ -29,7 +29,8 @@ The local model should define
 * The steps in the problem solution
 * The solution itself 
 * Ordering constraints on the steps
-    * No order
+    * No order - all
+    * No order - choose 1
     * Enforced order
     * Order not enforced, but preferred (stoichiometry, or other cohesion-related)
 * The hint order
@@ -69,3 +70,9 @@ The point is that, as in the case of math, there are some problem domains that a
 
 * It is not clear it is absolutely necessary from a pedagogical perspective (cf learning from examples)
 * It would require a substantial investment of time/code resources
+
+# KCs
+
+?Should be discriminated union (type for each KC)?
+Payload is description
+At runtime add list of {datetime, mastery}
