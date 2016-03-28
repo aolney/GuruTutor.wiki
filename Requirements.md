@@ -10,4 +10,5 @@
 * Everything must accept state object
 * Everything must be "jumpable" so elements can be isolated
 * Every GUI page must have a "report bug" that wraps up page and state object into bug report
+* Domain model/ped model does not include runtime information; at runtime these are "wrapped" with relevant information (e.g. datetime and mastery)
 
